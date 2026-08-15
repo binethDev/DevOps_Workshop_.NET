@@ -21,7 +21,7 @@ pool:
 
 variables:
   buildConfiguration: 'Release'
-  dotnetVersion: '8.0.x'
+  dotnetVersion: '10.0.x'
   projectPath: '**/*.csproj'   # adjust to match your project
 
 stages:
